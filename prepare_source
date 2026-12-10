@@ -1,12 +1,13 @@
 pkg=perl
 debian_version=5.44.0-3
 
-version=${debian_version}
+version_orig=5.40.1-8
+version=${version_orig}+really${debian_version}
 version_suffix=gl0~bp2150
 
 git_src -b "debian/$debian_version" "https://salsa.debian.org/perl-team/interpreter/perl.git"
 
-# Flush changelog so dch creates a fresh GardenLinux entry
+# Flush changelog because we "downgrade" and recreate it
 unlink $dir/src/debian/changelog
 
 # The patches are already applied on salsa
