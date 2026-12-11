@@ -1,5 +1,5 @@
 pkg=perl
-debian_version=5.42.3-1
+debian_version=5.44.0-3
 
 version_orig=5.40.1-8
 version=${version_orig}+really${debian_version}
